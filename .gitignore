@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Dataset
+WELFakeDataset.csv
+balanced_1500.csv
+
+# Model Files (ignore if they can be recreated)
+*.pkl
+*.joblib
+*.pt
+*.pth
